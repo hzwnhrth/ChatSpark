@@ -1,1 +1,22 @@
-[]
+[
+    {
+        "id": "msg_c04e66785e8d5493",
+        "room": "general",
+        "username": "apiz",
+        "content": "hi",
+        "type": "text",
+        "reactions": [],
+        "timestamp": "2026-05-26T06:50:14+00:00",
+        "unix_ts": 1779778214
+    },
+    {
+        "id": "msg_a62c75c03f2c0b0d",
+        "room": "general",
+        "username": "apiz",
+        "content": "how are you",
+        "type": "text",
+        "reactions": [],
+        "timestamp": "2026-05-26T06:50:24+00:00",
+        "unix_ts": 1779778224
+    }
+]

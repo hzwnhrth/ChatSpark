@@ -139,7 +139,7 @@ async function loadRooms() {
 function renderRooms(rooms) {
     roomList.innerHTML = rooms.map(room => `
         <li class="room-item ${room.id === currentRoom ? 'active' : ''}" data-room="${room.id}">
-            <span class="room-icon">${room.icon}</span>
+            <span class="room-icon">#</span>
             <div>
                 <div class="room-name">${room.name}</div>
                 <div class="room-desc">${room.description}</div>
@@ -150,7 +150,7 @@ function renderRooms(rooms) {
     // Update header
     const activeRoom = rooms.find(r => r.id === currentRoom);
     if (activeRoom) {
-        chatRoomIcon.textContent = activeRoom.icon;
+        chatRoomIcon.textContent = '#';
         chatRoomName.textContent = activeRoom.name;
         chatRoomDesc.textContent = activeRoom.description;
     }
@@ -215,7 +215,7 @@ function renderMessages() {
     if (messages.length === 0) {
         chatMessages.innerHTML = `
             <div class="system-message">
-                <div class="system-message-text">👋 Welcome to the chat! Be the first to say something.</div>
+                <div class="system-message-text">Welcome — be the first to say something.</div>
             </div>
         `;
         return;
@@ -265,7 +265,7 @@ function renderMessages() {
                     <div class="message-content">${formatContent(msg.content)}</div>
                     <div class="message-reactions">
                         ${renderReactions(msg)}
-                        <button class="reaction-add" data-id="${msg.id}" title="Add reaction">➕</button>
+                        <button class="reaction-add" data-id="${msg.id}" title="Add reaction">+</button>
                     </div>
                 </div>
             </div>
@@ -544,7 +544,7 @@ function getUserColor(username) {
         hash = username.charCodeAt(i) + ((hash << 5) - hash);
     }
     const hue = Math.abs(hash) % 360;
-    return `hsl(${hue}, 65%, 55%)`;
+    return `hsl(${hue}, 50%, 50%)`;
 }
 
 function getInitials(username) {
